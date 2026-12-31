@@ -36,4 +36,4 @@ Flask (optional backend API)
 📝 Publication
 
 This work was presented and published at the
-8th International Conference on Intelligent Computing (IConIC 2K25).
+8th International Conference on Intelligent Computing (IConIC 2K25) and yet to be published as an journal. 
